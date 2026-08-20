@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Penghapusan Akun - Belajar Bahasa Jepang</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background: #fafafa;
+            color: #333;
+            line-height: 1.7;
+        }
+        .hero {
+            background: linear-gradient(135deg, #b71c1c 0%, #e53935 100%);
+            color: #fff;
+            text-align: center;
+            padding: 60px 20px 40px;
+        }
+        .hero h1 { font-size: 28px; margin-bottom: 8px; }
+        .hero p { opacity: 0.9; font-size: 16px; }
+        .container { max-width: 780px; margin: 0 auto; padding: 30px 20px 60px; }
+        h2 {
+            color: #b71c1c;
+            font-size: 20px;
+            margin: 35px 0 15px;
+            padding-bottom: 8px;
+            border-bottom: 2px solid #ffebee;
+        }
+        .app-badge {
+            background: #fff;
+            padding: 25px;
+            border-radius: 16px;
+            box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+            text-align: center;
+            margin: -30px 0 30px;
+            position: relative;
+        }
+        .app-badge .icon {
+            width: 64px; height: 64px;
+            background: linear-gradient(135deg, #b71c1c, #e53935);
+            border-radius: 16px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 32px;
+            margin-bottom: 10px;
+        }
+        .app-badge h2 { border: none; margin: 0 0 5px; color: #333; }
+        .app-badge p { color: #666; font-size: 14px; margin: 0; }
+        .step {
+            background: #fff;
+            padding: 18px 22px;
+            border-left: 4px solid #e53935;
+            margin: 12px 0;
+            border-radius: 0 12px 12px 0;
+            box-shadow: 0 1px 6px rgba(0,0,0,0.06);
+        }
+        .step-number {
+            display: inline-block;
+            background: #e53935;
+            color: #fff;
+            width: 28px; height: 28px;
+            border-radius: 50%;
+            text-align: center;
+            line-height: 28px;
+            font-size: 14px;
+            font-weight: bold;
+            margin-right: 10px;
+        }
+        .note {
+            background: #fff3e0;
+            padding: 16px 20px;
+            border-radius: 12px;
+            margin: 18px 0;
+            font-size: 14px;
+            border-left: 4px solid #fb8c00;
+        }
+        .note strong { color: #e65100; }
+        .data-section {
+            background: #fff;
+            padding: 22px;
+            border-radius: 12px;
+            margin: 15px 0;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+        }
+        .data-section.deleted { border-left: 4px solid #e53935; }
+        .data-section.kept { border-left: 4px solid #fb8c00; }
+        .data-section ul { padding-left: 22px; }
+        .data-section li { margin: 8px 0; }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 12px;
+            font-size: 14px;
+        }
+        th {
+            background: #f5f5f5;
+            padding: 12px;
+            text-align: left;
+            border-bottom: 2px solid #e0e0e0;
+        }
+        td {
+            padding: 11px 12px;
+            border-bottom: 1px solid #f0f0f0;
+        }
+        .contact-box {
+            background: linear-gradient(135deg, #e3f2fd, #bbdefb);
+            padding: 28px;
+            border-radius: 16px;
+            margin-top: 30px;
+            text-align: center;
+        }
+        .contact-box h2 { color: #1565c0; border: none; margin-top: 0; }
+        .contact-box a {
+            color: #1565c0;
+            font-weight: 600;
+            text-decoration: none;
+            border-bottom: 2px solid #90caf9;
+        }
+        .contact-box a:hover { border-bottom-color: #1565c0; }
+        .alt-method {
+            background: #f3e5f5;
+            padding: 18px 22px;
+            border-radius: 12px;
+            margin: 15px 0;
+            border-left: 4px solid #9c27b0;
+        }
+        footer {
+            text-align: center;
+            color: #999;
+            font-size: 13px;
+            padding: 30px 20px;
+            border-top: 1px solid #eee;
+            margin-top: 40px;
+        }
+        @media (max-width: 600px) {
+            .hero h1 { font-size: 22px; }
+            .container { padding: 20px 15px 40px; }
+            table { font-size: 13px; }
+            th, td { padding: 8px 6px; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- HERO -->
+    <div class="hero">
+        <h1>🗑️ Permintaan Penghapusan Akun</h1>
+        <p>Kami menghormati hak Anda untuk menghapus data pribadi</p>
+    </div>
+
+    <div class="container">
+
+        <!-- APP INFO -->
+        <div class="app-badge">
+            <div class="icon">🇯🇵</div>
+            <h2>Belajar Bahasa Jepang</h2>
+            <p>Developer: <strong>stranzy</strong></p>
+        </div>
+
+        <!-- ============================================ -->
+        <!-- CARA 1: MELALUI APLIKASI -->
+        <!-- ============================================ -->
+        <h2>📱 Cara Menghapus Akun Melalui Aplikasi</h2>
+
+        <div class="step">
+            <span class="step-number">1</span>
+            Buka aplikasi <strong>Belajar Bahasa Jepang</strong> di perangkat Anda.
+        </div>
+        <div class="step">
+            <span class="step-number">2</span>
+            Login ke akun Anda jika belum login.
+        </div>
+        <div class="step">
+            <span class="step-number">3</span>
+            Buka menu <strong>Profil (👤) → ⚙️ Pengaturan → Kelola Akun</strong>.
+        </div>
+        <div class="step">
+            <span class="step-number">4</span>
+            Pilih opsi <strong>"Hapus Akun Saya"</strong>.
+        </div>
+        <div class="step">
+            <span class="step-number">5</span>
+            Konfirmasi dengan memasukkan alamat email akun Anda, lalu tap <strong>"Ya, Hapus Akun Saya"</strong>.
+        </div>
+
+        <div class="note">
+            ⚡ <strong>Akun dan data akan dihapus secara permanen dan langsung.</strong><br>
+            Setelah Anda mengonfirmasi penghapusan, semua data akan dihapus dari server kami secara permanen dan tidak dapat dikembalikan.
+        </div>
+
+        <!-- ============================================ -->
+        <!-- CARA 2: VIA EMAIL -->
+        <!-- ============================================ -->
+        <h2>📧 Cara Alternatif (Tanpa Aplikasi)</h2>
+
+        <div class="alt-method">
+            <p><strong>Kirim email</strong> ke:</p>
+            <p style="margin: 10px 0;">
+                <a href="mailto:stranzygear@gmail.com?subject=Permintaan Hapus Akun - Belajar Bahasa Jepang" style="color:#7b1fa2; font-weight:bold; font-size:18px;">
+                    stranzygear@gmail.com
+                </a>
+            </p>
+            <p>Dengan informasi berikut:</p>
+            <ul style="margin-top: 10px; padding-left: 20px;">
+                <li><strong>Subjek:</strong> "Permintaan Hapus Akun - Belajar Bahasa Jepang"</li>
+                <li><strong>Email terdaftar</strong> di akun Anda</li>
+                <li><strong>Alasan penghapusan</strong> (opsional)</li>
+            </ul>
+            <div class="note" style="margin-top: 15px; margin-bottom: 0;">
+                ⚡ Kami akan memproses penghapusan <strong>dalam 1×24 jam</strong> setelah verifikasi.
+            </div>
+        </div>
+
+        <!-- ============================================ -->
+        <!-- DATA YANG DIHAPUS -->
+        <!-- ============================================ -->
+        <h2>❌ Data yang Akan Dihapus Secara Permanen</h2>
+
+        <div class="data-section deleted">
+            <ul>
+                <li>👤 <strong>Profil pengguna</strong> — nama, email, foto profil</li>
+                <li>📊 <strong>Riwayat belajar</strong> — materi yang dipelajari, progres setiap pelajaran</li>
+                <li>🀄 <strong>Data kanji</strong> — kanji yang dipelajari, level kemampuan kanji</li>
+                <li>📖 <strong>Data kosakata</strong> — daftar kosakata, frekuensi latihan, skor</li>
+                <li>📝 <strong>Data grammar</strong> — progres belajar tata bahasa Jepang</li>
+                <li>🎧 <strong>Data listening</strong> — riwayat latihan mendengarkan & pengucapan</li>
+                <li>🏆 <strong>Pencapaian & skor</strong> — streak, poin, level, leaderboard</li>
+                <li>⚙️ <strong>Pengaturan personal</strong> — preferensi bahasa UI, notifikasi, level</li>
+                <li>🔑 <strong>Sesi login & token</strong> — semua sesi aktif akan diakhiri</li>
+            </ul>
+        </div>
+
+        <!-- ============================================ -->
+        <!-- DATA YANG DISIMPAN -->
+        <!-- ============================================ -->
+        <h2>💾 Data yang Tetap Disimpan (Retensi)</h2>
+
+        <div class="data-section kept">
+            <p>Kami wajib menyimpan sejumlah data tertentu berdasarkan peraturan perundang-undangan yang berlaku:</p>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Jenis Data</th>
+                        <th>Alasan Penyimpanan</th>
+                        <th>Periode Retensi</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Data transaksi pembelian (in-app purchase)</td>
+                        <td>Kepatuhan hukum & audit keuangan</td>
+                        <td><strong>5 tahun</strong></td>
+                    </tr>
+                    <tr>
+                        <td>Data penagihan & pajak</td>
+                        <td>Peraturan perpajakan & keuangan</td>
+                        <td><strong>7 tahun</strong></td>
+                    </tr>
+                    <tr>
+                        <td>Log keamanan (IP, percobaan login)</td>
+                        <td>Keamanan sistem & deteksi penyalahgunaan</td>
+                        <td><strong>90 hari</strong></td>
+                    </tr>
+                    <tr>
+                        <td>Data komunikasi dengan dukungan pelanggan</td>
+                        <td>Kualitas layanan & penyelesaian sengketa</td>
+                        <td><strong>2 tahun</strong></td>
+                    </tr>
+                    <tr>
+                        <td>Data analitik anonim (tanpa identitas personal)</td>
+                        <td>Peningkatan kualitas aplikasi</td>
+                        <td><strong>Tanpa batas</strong> (tidak teridentifikasi)</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div class="note">
+            ⚠️ <strong>Penting:</strong> Setelah periode retensi berakhir, data tersebut akan dihapus secara otomatis dari server kami. Data anonim tidak dapat dikaitkan kembali kepada Anda.
+        </div>
+
+        <!-- ============================================ -->
+        <!-- KONTAK -->
+        <!-- ============================================ -->
+        <div class="contact-box">
+            <h2>📬 Ada Pertanyaan?</h2>
+            <p>Hubungi kami melalui email:</p>
+            <p style="margin: 15px 0;">
+                <a href="mailto:stranzygear@gmail.com">stranzygear@gmail.com</a>
+            </p>
+            <p>Waktu respons: <strong>maksimal 1×24 jam</strong></p>
+        </div>
+
+    </div>
+
+    <footer>
+        Terakhir diperbarui: Agustus 2026<br>
+        © 2026 stranzy. All rights reserved.
+    </footer>
+
+</body>
+</html>

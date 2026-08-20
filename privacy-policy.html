@@ -1,0 +1,591 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kebijakan Privasi - Belajar Bahasa Jepang</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background: #fafafa;
+            color: #333;
+            line-height: 1.8;
+        }
+        .hero {
+            background: linear-gradient(135deg, #b71c1c 0%, #e53935 100%);
+            color: #fff;
+            text-align: center;
+            padding: 60px 20px 40px;
+        }
+        .hero h1 { font-size: 28px; margin-bottom: 8px; }
+        .hero p { opacity: 0.9; font-size: 15px; max-width: 500px; margin: 0 auto; }
+        .container { max-width: 780px; margin: 0 auto; padding: 30px 20px 60px; }
+        .toc {
+            background: #fff;
+            padding: 25px 30px;
+            border-radius: 16px;
+            box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+            margin: -30px 0 35px;
+            position: relative;
+        }
+        .toc h2 { color: #b71c1c; font-size: 16px; margin-bottom: 12px; border: none; padding: 0; }
+        .toc ol { padding-left: 20px; }
+        .toc li { margin: 6px 0; }
+        .toc a { color: #e53935; text-decoration: none; }
+        .toc a:hover { text-decoration: underline; }
+        .last-updated {
+            display: inline-block;
+            background: #fff3e0;
+            color: #e65100;
+            padding: 6px 14px;
+            border-radius: 20px;
+            font-size: 13px;
+            margin-bottom: 20px;
+            font-weight: 500;
+        }
+        .section {
+            background: #fff;
+            padding: 28px;
+            border-radius: 16px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.06);
+            margin: 20px 0;
+        }
+        .section h2 {
+            color: #b71c1c;
+            font-size: 19px;
+            margin: 0 0 15px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #ffebee;
+        }
+        .section h3 {
+            color: #333;
+            font-size: 16px;
+            margin: 20px 0 8px;
+        }
+        .section p, .section li { font-size: 15px; }
+        .section ul, .section ol { padding-left: 22px; margin: 10px 0; }
+        .section li { margin: 6px 0; }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 15px 0;
+            font-size: 14px;
+        }
+        th {
+            background: #f5f5f5;
+            padding: 12px;
+            text-align: left;
+            border-bottom: 2px solid #e0e0e0;
+        }
+        td {
+            padding: 11px 12px;
+            border-bottom: 1px solid #f0f0f0;
+            vertical-align: top;
+        }
+        .highlight-box {
+            padding: 18px 22px;
+            border-radius: 12px;
+            margin: 15px 0;
+            font-size: 14px;
+        }
+        .highlight-box.warning { background: #fff3e0; border-left: 4px solid #fb8c00; }
+        .highlight-box.info { background: #e3f2fd; border-left: 4px solid #1976d2; }
+        .highlight-box.success { background: #e8f5e9; border-left: 4px solid #43a047; }
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px;
+            margin-top: 15px;
+        }
+        .contact-card {
+            background: #f5f5f5;
+            padding: 18px;
+            border-radius: 12px;
+            text-align: center;
+        }
+        .contact-card .label { font-size: 13px; color: #999; margin-bottom: 5px; }
+        .contact-card .value { font-weight: 600; color: #333; }
+        .contact-card a { color: #e53935; text-decoration: none; }
+        .children-box {
+            background: #fce4ec;
+            padding: 20px;
+            border-radius: 12px;
+            margin: 15px 0;
+            border-left: 4px solid #e53935;
+        }
+        footer {
+            text-align: center;
+            color: #999;
+            font-size: 13px;
+            padding: 30px 20px;
+            border-top: 1px solid #eee;
+            margin-top: 40px;
+        }
+        @media (max-width: 600px) {
+            .hero h1 { font-size: 22px; }
+            .container { padding: 20px 15px 40px; }
+            .contact-grid { grid-template-columns: 1fr; }
+            .section { padding: 20px; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- HERO -->
+    <div class="hero">
+        <h1>📋 Kebijakan Privasi</h1>
+        <p>Bagaimana kami melindungi data pribadi Anda di Belajar Bahasa Jepang</p>
+    </div>
+
+    <div class="container">
+
+        <!-- TABLE OF CONTENTS -->
+        <div class="toc">
+            <h2>📑 Daftar Isi</h2>
+            <ol>
+                <li><a href="#pengantar">Pengantar</a></li>
+                <li><a href="#informasi-dikumpulkan">Informasi yang Kami Kumpulkan</a></li>
+                <li><a href="#cara-mengumpulkan">Cara Kami Mengumpulkan Informasi</a></li>
+                <li><a href="#penggunaan">Penggunaan Informasi</a></li>
+                <li><a href="#penyimpanan">Penyimpanan & Keamanan Data</a></li>
+                <li><a href="#berbagi">Berbagi Informasi dengan Pihak Ketiga</a></li>
+                <li><a href="#hak-pengguna">Hak Pengguna</a></li>
+                <li><a href="#data-anak">Perlindungan Data Anak</a></li>
+                <li><a href="#perubahan">Perubahan Kebijakan Privasi</a></li>
+                <li><a href="#kontak">Kontak Kami</a></li>
+            </ol>
+        </div>
+
+        <p class="last-updated">Terakhir diperbarui: Agustus 2026</p>
+
+        <!-- ============================================ -->
+        <!-- 1. PENGANTAR -->
+        <!-- ============================================ -->
+        <div class="section" id="pengantar">
+            <h2>1. Pengantar</h2>
+            <p>
+                Kebijakan Privasi ini menjelaskan bagaimana <strong>"stranzy"</strong>
+                ("kami", "kita") mengumpulkan, menggunakan, menyimpan, dan melindungi informasi pribadi
+                Anda saat Anda menggunakan aplikasi <strong>Belajar Bahasa Jepang</strong> ("Aplikasi").
+            </p>
+            <p style="margin-top: 12px;">
+                Dengan menggunakan Aplikasi kami, Anda menyetujui praktik yang dijelaskan dalam Kebijakan
+                Privasi ini. Kami berkomitmen melindungi privasi Anda sesuai dengan peraturan perundang-undangan
+                yang berlaku, termasuk <strong>Undang-Undang Pelindungan Data Pribadi (UU PDP) No. 27 Tahun 2022</strong>
+                di Indonesia.
+            </p>
+        </div>
+
+        <!-- ============================================ -->
+        <!-- 2. INFORMASI YANG DIKUMPULKAN -->
+        <!-- ============================================ -->
+        <div class="section" id="informasi-dikumpulkan">
+            <h2>2. Informasi yang Kami Kumpulkan</h2>
+
+            <h3>2.1 Informasi yang Anda Berikan Secara Langsung</h3>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Jenis Data</th>
+                        <th>Contoh</th>
+                        <th>Kapan Dikumpulkan</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>Informasi Akun</strong></td>
+                        <td>Nama, alamat email, foto profil</td>
+                        <td>Saat mendaftar akun</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Informasi Profil</strong></td>
+                        <td>Level bahasa Jepang, tujuan belajar, preferensi</td>
+                        <td>Saat mengatur profil</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Data Komunikasi</strong></td>
+                        <td>Pesan, email, umpan balik yang Anda kirim</td>
+                        <td>Saat menghubungi dukungan</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Informasi Pembayaran</strong></td>
+                        <td>Data pembelian in-app (ditangani oleh Google Play)</td>
+                        <td>Saat melakukan pembelian</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <h3>2.2 Informasi yang Dikumpulkan Secara Otomatis</h3>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Jenis Data</th>
+                        <th>Contoh</th>
+                        <th>Tujuan</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>Data Penggunaan</strong></td>
+                        <td>Materi dipelajari, waktu belajar, skor kuis, streak</td>
+                        <td>Memantau progres belajar</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Data Perangkat</strong></td>
+                        <td>Tipe perangkat, versi OS, bahasa sistem</td>
+                        <td>Kompatibilitas & perbaikan bug</td>
+                    </tr>
+                    <tr>
+                        <td><strong>ID Perangkat</strong></td>
+                        <td>ID iklan Google Advertising ID (GAID)</td>
+                        <td>Analitik & iklan</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Log Aplikasi</strong></td>
+                        <td>Error log, kinerja aplikasi, crash report</td>
+                        <td>Penanganan masalah teknis</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Alamat IP</strong></td>
+                        <td>Alamat IP saat koneksi</td>
+                        <td>Keamanan & lokasi umum</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <h3>2.3 Informasi dari Pihak Ketiga</h3>
+            <ul>
+                <li><strong>Google Play Services</strong> — informasi autentikasi saat login dengan Google</li>
+                <li><strong>Layanan Analitik</strong> — data penggunaan aplikasi (anonymized)</li>
+            </ul>
+        </div>
+
+        <!-- ============================================ -->
+        <!-- 3. CARA MENGUMPULKAN -->
+        <!-- ============================================ -->
+        <div class="section" id="cara-mengumpulkan">
+            <h2>3. Cara Kami Mengumpulkan Informasi</h2>
+            <ul>
+                <li><strong>Secara langsung</strong> — saat Anda mendaftar, mengisi profil, atau berinteraksi dengan Aplikasi</li>
+                <li><strong>Otomatis</strong> — saat Anda menggunakan Aplikasi (data penggunaan, log, informasi perangkat)</li>
+                <li><strong>Melalui pihak ketiga</strong> — dari layanan Google (autentikasi, analitik, iklan)</li>
+            </ul>
+            <div class="highlight-box info">
+                💡 Kami <strong>tidak</strong> mengumpulkan data biometrik, data kesehatan, atau informasi sensitif lainnya dari perangkat Anda.
+            </div>
+        </div>
+
+        <!-- ============================================ -->
+        <!-- 4. PENGGUNAAN INFORMASI -->
+        <!-- ============================================ -->
+        <div class="section" id="penggunaan">
+            <h2>4. Penggunaan Informasi</h2>
+            <p>Kami menggunakan informasi yang dikumpulkan untuk:</p>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Tujuan</th>
+                        <th>Penjelasan</th>
+                        <th>Dasar Hukum</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>📱 <strong>Penyediaan Layanan</strong></td>
+                        <td>Menjalankan fitur belajar, menyimpan progres, sinkronisasi data</td>
+                        <td>Pelaksanaan kontrak</td>
+                    </tr>
+                    <tr>
+                        <td>🎨 <strong>Personalisasi</strong></td>
+                        <td>Menyesuaikan materi belajar, rekomendasi kosakata & kanji</td>
+                        <td>Kepentingan sah</td>
+                    </tr>
+                    <tr>
+                        <td>🔧 <strong>Peningkatan Layanan</strong></td>
+                        <td>Perbaikan bug, optimasi performa, pengembangan fitur baru</td>
+                        <td>Kepentingan sah</td>
+                    </tr>
+                    <tr>
+                        <td>📊 <strong>Analitik</strong></td>
+                        <td>Memahami pola penggunaan, mengukur efektivitas materi</td>
+                        <td>Kepentingan sah</td>
+                    </tr>
+                    <tr>
+                        <td>🔒 <strong>Keamanan</strong></td>
+                        <td>Deteksi penyalahgunaan, pencegahan fraud, proteksi akun</td>
+                        <td>Kepentingan sah</td>
+                    </tr>
+                    <tr>
+                        <td>📧 <strong>Komunikasi</strong></td>
+                        <td>Mengirim notifikasi belajar, pembaruan penting, respons dukungan</td>
+                        <td>Persetujuan / Kontrak</td>
+                    </tr>
+                    <tr>
+                        <td>📜 <strong>Kepatuhan Hukum</strong></td>
+                        <td>Pemenuhan kewajiban hukum, perpajakan, audit</td>
+                        <td>Kewajiban hukum</td>
+                    </tr>
+                    <tr>
+                        <td>📢 <strong>Iklan</strong></td>
+                        <td>Menampilkan iklan yang relevan (jika menggunakan versi gratis)</td>
+                        <td>Persetujuan</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <!-- ============================================ -->
+        <!-- 5. PENYIMPANAN & KEAMANAN -->
+        <!-- ============================================ -->
+        <div class="section" id="penyimpanan">
+            <h2>5. Penyimpanan & Keamanan Data</h2>
+
+            <h3>5.1 Lokasi Penyimpanan</h3>
+            <p>
+                Data Anda disimpan di server cloud yang berlokasi di <strong>Indonesia</strong> dan
+                <strong>Singapura</strong> (untuk redundansi). Kami memastikan penyimpanan data sesuai
+                dengan peraturan perlindungan data yang berlaku.
+            </p>
+
+            <h3>5.2 Metode Keamanan</h3>
+            <ul>
+                <li>🔒 <strong>Enkripsi TLS/SSL</strong> — semua data transit dienkripsi</li>
+                <li>🔐 <strong>Enkripsi Data Menyilang (At Rest)</strong> — data sensitif dienkripsi saat disimpan</li>
+                <li>🛡️ <strong>Otentikasi Berbasis Token</strong> — autentikasi yang aman untuk setiap sesi</li>
+                <li>🔍 <strong>Pemantauan Keamanan</strong> — deteksi akses tidak sah secara real-time</li>
+            </ul>
+
+            <h3>5.3 Periode Penyimpanan</h3>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Jenis Data</th>
+                        <th>Periode Penyimpanan</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Akun & data profil aktif</td>
+                        <td>Dihapus <strong>secara langsung</strong> saat permintaan penghapusan dikonfirmasi</td>
+                    </tr>
+                    <tr>
+                        <td>Data transaksi</td>
+                        <td><strong>5 tahun</strong> (kepatuhan hukum)</td>
+                    </tr>
+                    <tr>
+                        <td>Data penagihan & pajak</td>
+                        <td><strong>7 tahun</strong> (peraturan perpajakan)</td>
+                    </tr>
+                    <tr>
+                        <td>Log keamanan</td>
+                        <td><strong>90 hari</strong></td>
+                    </tr>
+                    <tr>
+                        <td>Data komunikasi dukungan</td>
+                        <td><strong>2 tahun</strong></td>
+                    </tr>
+                    <tr>
+                        <td>Data analitik anonim</td>
+                        <td><strong>Tanpa batas</strong> (tidak teridentifikasi)</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <!-- ============================================ -->
+        <!-- 6. BERBAGI DENGAN PIHAK KETIGA -->
+        <!-- ============================================ -->
+        <div class="section" id="berbagi">
+            <h2>6. Berbagi Informasi dengan Pihak Ketiga</h2>
+            <p>Kami <strong>tidak menjual</strong> data pribadi Anda kepada pihak manapun. Kami hanya berbagi data dengan pihak ketiga berikut:</p>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Pihak Ketiga</th>
+                        <th>Tujuan</th>
+                        <th>Jenis Data</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>Google LLC</strong> (Google Play Services, Firebase)</td>
+                        <td>Autentikasi, analitik, notifikasi push, crashlytics</td>
+                        <td>ID perangkat, data penggunaan, log error</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Google AdMob</strong></td>
+                        <td>Penayangan iklan (versi gratis)</td>
+                        <td>GAID, data demografi umur & minat</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Layanan Cloud Hosting</strong></td>
+                        <td>Penyimpanan data server</td>
+                        <td>Data backend (terenkripsi)</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <div class="highlight-box warning">
+                ⚠️ <strong>Pihak ketiga memiliki kebijakan privasi mereka sendiri.</strong> Kami menyarankan Anda untuk membaca kebijakan privasi Google:
+                <a href="https://policies.google.com/privacy" target="_blank" style="color:#e65100;">https://policies.google.com/privacy</a>
+            </div>
+
+            <p style="margin-top: 15px;">Kami <strong>mungkin</strong> membagikan data dalam situasi berikut:</p>
+            <ul>
+                <li>Ketika diwajibkan oleh hukum atau proses hukum</li>
+                <li>Untuk melindungi hak, properti, atau keamanan kami, pengguna kami, atau publik</li>
+                <li>Dalam hubungan dengan merger, akuisisi, atau penjualan aset</li>
+            </ul>
+        </div>
+
+        <!-- ============================================ -->
+        <!-- 7. HAK PENGGUNA -->
+        <!-- ============================================ -->
+        <div class="section" id="hak-pengguna">
+            <h2>7. Hak Pengguna</h2>
+            <p>Anda memiliki hak-hak berikut terkait data pribadi Anda:</p>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Hak</th>
+                        <th>Penjelasan</th>
+                        <th>Bagaimana</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>👁️ <strong>Hak Akses</strong></td>
+                        <td>Mengetahui data apa yang kami miliki tentang Anda</td>
+                        <td>Melalui menu Pengaturan → Data Saya</td>
+                    </tr>
+                    <tr>
+                        <td>✏️ <strong>Hak Koreksi</strong></td>
+                        <td>Memperbaiki data yang tidak akurat</td>
+                        <td>Melalui menu Pengaturan → Edit Profil</td>
+                    </tr>
+                    <tr>
+                        <td>🗑️ <strong>Hak Penghapusan</strong></td>
+                        <td>Meminta penghapusan akun dan data pribadi</td>
+                        <td><a href="account-deletion.html" style="color:#e53935;">Lihat halaman Hapus Akun</a></td>
+                    </tr>
+                    <tr>
+                        <td>⏸️ <strong>Hak Pembatasan</strong></td>
+                        <td>Meminta pembatasan pemrosesan data</td>
+                        <td>Email kami</td>
+                    </tr>
+                    <tr>
+                        <td>📦 <strong>Hak Portabilitas</strong></td>
+                        <td>Menerima data dalam format yang dapat dibaca mesin</td>
+                        <td>Email kami dengan permintaan</td>
+                    </tr>
+                    <tr>
+                        <td>🚫 <strong>Hak Keberatan</strong></td>
+                        <td>Menolak pemrosesan data untuk tujuan tertentu</td>
+                        <td>Email kami atau atur di Pengaturan</td>
+                    </tr>
+                    <tr>
+                        <td>🔄 <strong>Hak Menarik Persetujuan</strong></td>
+                        <td>Mencabut persetujuan kapan saja</td>
+                        <td>Nonaktifkan di Pengaturan atau hubungi kami</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <div class="highlight-box info">
+                📧 Untuk menggunakan hak-hak di atas, hubungi kami di <strong>stranzygear@gmail.com</strong> dengan subjek
+                "Permintaan Hak Privasi". Kami akan merespon dalam <strong>30 hari kerja</strong>.
+            </div>
+
+            <h3>7.1 Pengelolaan Notifikasi</h3>
+            <p>Anda dapat mengelola preferensi notifikasi kapan saja melalui:</p>
+            <ul>
+                <li><strong>Dalam Aplikasi:</strong> Pengaturan → Notifikasi</li>
+                <li><strong>Sistem Perangkat:</strong> Pengaturan → Aplikasi → Belajar Bahasa Jepang → Notifikasi</li>
+            </ul>
+        </div>
+
+        <!-- ============================================ -->
+        <!-- 8. PERLINDUNGAN DATA ANAK -->
+        <!-- ============================================ -->
+        <div class="section" id="data-anak">
+            <h2>8. Perlindungan Data Anak</h2>
+
+            <div class="children-box">
+                <p><strong>⚠️ Aplikasi ini bukan ditujukan khusus untuk anak di bawah umur 13 tahun.</strong></p>
+            </div>
+
+            <p>
+                Kami tidak secara sadar mengumpulkan informasi pribadi dari anak di bawah usia 13 tahun.
+                Jika kami mengetahui bahwa kami telah mengumpulkan data dari anak di bawah 13 tahun
+                tanpa verifikasi persetujuan orang tua, kami akan menghapus informasi tersebut sesegera mungkin.
+            </p>
+            <p style="margin-top: 10px;">
+                Jika Anda adalah orang tua atau wali dan yakin anak Anda telah memberikan data pribadi
+                kepada kami, silakan hubungi kami di <strong>stranzygear@gmail.com</strong>.
+            </p>
+        </div>
+
+        <!-- ============================================ -->
+        <!-- 9. PERUBAHAN KEBIJAKAN -->
+        <!-- ============================================ -->
+        <div class="section" id="perubahan">
+            <h2>9. Perubahan Kebijakan Privasi</h2>
+            <p>
+                Kami dapat memperbarui Kebijakan Privasi ini dari waktu ke waktu. Setiap perubahan
+                akan dipublikasikan di halaman ini dengan tanggal pembaruan terbaru.
+            </p>
+            <ul style="margin-top: 12px;">
+                <li>Perubahan <strong>minor</strong> akan dipublikasikan tanpa pemberitahuan khusus</li>
+                <li>Perubahan <strong>signifikan</strong> akan diberitahukan melalui notifikasi dalam aplikasi atau email</li>
+            </ul>
+            <div class="highlight-box success">
+                ✅ Kami menyarankan Anda untuk memeriksa halaman ini secara berkala untuk tetap mengetahui
+                bagaimana kami melindungi informasi Anda.
+            </div>
+        </div>
+
+        <!-- ============================================ -->
+        <!-- 10. KONTAK -->
+        <!-- ============================================ -->
+        <div class="section" id="kontak">
+            <h2>10. Kontak Kami</h2>
+            <p>Jika Anda memiliki pertanyaan, keluhan, atau permintaan terkait Kebijakan Privasi ini, silakan hubungi kami:</p>
+
+            <div class="contact-grid">
+                <div class="contact-card">
+                    <div class="label">📧 Email</div>
+                    <div class="value"><a href="mailto:stranzygear@gmail.com">stranzygear@gmail.com</a></div>
+                </div>
+                <div class="contact-card">
+                    <div class="label">🏢 Developer</div>
+                    <div class="value">stranzy</div>
+                </div>
+                <div class="contact-card">
+                    <div class="label">📍 Lokasi</div>
+                    <div class="value">Indonesia</div>
+                </div>
+                <div class="contact-card">
+                    <div class="label">⏱️ Waktu Respons</div>
+                    <div class="value">Maks. 30 hari kerja</div>
+                </div>
+            </div>
+
+            <div class="highlight-box info" style="margin-top: 20px;">
+                💡 Jika Anda merasa hak privasi Anda tidak terpenuhi, Anda berhak mengajukan
+                keluhan kepada <strong>otoritas perlindungan data</strong> yang berwenang di Indonesia.
+            </div>
+        </div>
+
+    </div>
+
+    <footer>
+        © 2026 stranzy. All rights reserved.<br>
+        Kebijakan Privasi ini berlaku efektif mulai Agustus 2026.
+    </footer>
+
+</body>
+</html>
